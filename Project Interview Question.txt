@@ -1,0 +1,229 @@
+1. What is cybersecurity and why is it important?
+
+	Cybersecurity is the practice of protecting systems, networks, and data from digital attacks, unauthorized access, and damage. It encompasses technologies, processes, and policies to safeguard information integrity, confidentiality, and availability. It's important because cyber threats like data breaches, ransomware, and espionage can lead to financial losses, reputational damage, legal consequences, and national security risks in an increasingly digital world.
+
+2. What’s the difference between a threat, a vulnerability, and a risk?
+
+	Threat: A potential cause of harm, such as a hacker, malware, or natural disaster that could exploit weaknesses.
+Vulnerability: A weakness in a system, software, or process that can be exploited by a threat, like an unpatched software flaw.
+Risk: The likelihood and impact of a threat exploiting a vulnerability, often quantified as risk = probability × impact. Risk management involves mitigating these through controls.
+
+3. Define CIA triad (Confidentiality, Integrity, Availability)
+
+	The CIA triad is a foundational model in information security:
+
+Confidentiality: Ensures data is accessible only to authorized users (e.g., via encryption).
+Integrity: Protects data from unauthorized modifications (e.g., through hashing or access controls).
+Availability: Ensures systems and data are accessible when needed (e.g., via redundancy and DDoS protection).
+
+4. What is the difference between IDS and IPS?
+
+IDS (Intrusion Detection System): Monitors network traffic for suspicious activity and alerts administrators but does not block threats.
+IPS (Intrusion Prevention System): Actively detects and blocks malicious traffic in real-time, combining detection with prevention.
+
+5. What is the difference between symmetric and asymmetric encryption?
+
+Symmetric encryption: Uses a single shared key for both encryption and decryption (e.g., AES). It's fast but requires secure key distribution.
+Asymmetric encryption: Uses a public key for encryption and a private key for decryption (e.g., RSA). It's slower but enables secure key exchange without sharing secrets.
+
+6. What is the principle of least privilege?
+
+	The principle of least privilege (PoLP) grants users and systems only the minimum access rights necessary to perform their tasks. This minimizes damage from breaches by limiting lateral movement for attackers.
+
+7. Explain the difference between hashing and encryption.
+
+	Hashing: A one-way function that converts data into a fixed-size string (hash) for integrity checks (e.g., SHA-256). It cannot be reversed to retrieve original data.
+Encryption: A two-way process that scrambles data using keys, allowing decryption to recover the original (e.g., AES). It's for confidentiality, not integrity.
+
+8. What is two-factor authentication (2FA) and how does it work?
+
+	2FA adds a second verification layer beyond passwords, requiring something you know (password), have (e.g., phone), or are (biometrics). It works by sending a code to your device or using an app like Google Authenticator, reducing risks from stolen passwords.
+
+9. What is the difference between black hat, white hat, and grey hat hackers?
+
+	Black hat hackers: Malicious actors who exploit vulnerabilities for personal gain, causing harm.
+White hat hackers: Ethical hackers who test systems with permission to improve security.
+Grey hat hackers: Operate in a legal gray area, finding vulnerabilities without permission but often disclosing them without exploitation.
+
+10. What are some common cyber attack vectors?
+
+	Common vectors include phishing emails, malware (e.g., viruses, trojans), SQL injection, cross-site scripting (XSS), buffer overflows, DDoS attacks, and exploiting unpatched software or weak passwords.
+
+11. What is a firewall and how does it work?
+
+	A firewall is a network security device that monitors and controls incoming/outgoing traffic based on predefined rules. It works by inspecting packets against rules (e.g., IP addresses, ports) to allow or block traffic, preventing unauthorized access.
+
+12. What is a DMZ in network security?
+
+	A DMZ (Demilitarized Zone) is a network segment between an internal network and the internet, hosting public-facing services like web servers. It adds security by isolating these services, reducing exposure of the internal network to external threats.
+
+13. What are the different types of firewalls?
+
+	Packet-filtering firewalls: Inspect packets based on source/destination IP, ports, and protocols.
+Stateful inspection firewalls: Track connection states for more context-aware filtering.
+Proxy firewalls: Act as intermediaries, hiding internal network details.
+Next-generation firewalls (NGFW): Include advanced features like application awareness and intrusion prevention.
+
+14. What is port scanning and how is it used in cyber attacks?
+
+Port scanning involves probing a network for open ports using tools like Nmap to identify services. Attackers use it for reconnaissance to find vulnerabilities, while defenders use it for security audits.
+
+15. What is ARP poisoning and how can it be prevented?
+
+	ARP poisoning (or ARP spoofing) manipulates the ARP protocol to associate an attacker's MAC address with a legitimate IP, enabling man-in-the-middle attacks. Prevention includes using static ARP tables, ARP inspection on switches, or tools like ARPwatch.
+
+16. What are TCP and UDP? How do they differ in security context?
+
+	TCP (Transmission Control Protocol): Connection-oriented, reliable, with error checking and retransmission. In security, it's used for secure protocols like HTTPS but can be exploited in SYN floods.
+UDP (User Datagram Protocol): Connectionless, faster, without reliability checks. It's riskier for security as it lacks built-in error handling, making it susceptible to spoofing or amplification attacks (e.g., in DNS amplification DDoS).
+
+17. What is VPN and how does it ensure secure communication?
+
+	A VPN (Virtual Private Network) creates an encrypted tunnel over the internet, masking IP addresses and securing data. It ensures security through protocols like OpenVPN or IPSec, encrypting traffic to prevent eavesdropping and protect against MITM attacks.
+
+18. What is MAC flooding?
+
+	MAC flooding overwhelms a switch's CAM table with fake MAC addresses, forcing it to broadcast traffic like a hub. This allows attackers to sniff all traffic, enabling eavesdropping or MITM attacks.
+
+19. How do you secure a Wi-Fi network?
+
+	Use WPA3 encryption.
+Change default SSID and passwords.
+Enable MAC filtering and disable WPS.
+Use a strong passphrase and hide the SSID.
+Regularly update firmware and monitor for unauthorized devices.
+
+20. What are the roles of SSL/TLS in network security?
+
+	SSL/TLS encrypts data in transit, ensuring confidentiality and integrity. They authenticate servers via certificates, prevent MITM attacks, and enable secure protocols like HTTPS, protecting against eavesdropping and tampering.
+
+21. What is OS hardening? Name a few techniques.
+
+	OS hardening secures an operating system by reducing attack surfaces. Techniques include disabling unnecessary services, applying patches, configuring firewalls, enforcing strong passwords, removing default accounts, and using tools like SELinux or AppArmor.
+
+22. What is a rootkit and how does it work?
+
+	A rootkit is malware that hides its presence and grants unauthorized access. It works by modifying system files, kernel modules, or boot processes to evade detection, often installed after initial compromise via exploits.
+
+23. What is patch management and why is it important?
+
+	Patch management involves identifying, testing, and applying software updates to fix vulnerabilities. It's crucial because unpatched systems are prime targets for exploits, as seen in events like WannaCry, preventing breaches and ensuring compliance.
+
+24. How do you secure a Linux server?	
+
+	Keep the system updated with package managers like apt or yum.
+Use firewalls (e.g., UFW or iptables) and SELinux/AppArmor.
+Implement SSH key authentication and disable root login.
+Monitor logs with tools like rsyslog and fail2ban.
+Regularly audit permissions and use intrusion detection like OSSEC.
+
+25. What is privilege escalation and how can it be prevented?
+
+	Privilege escalation is gaining higher access levels than authorized (e.g., from user to admin). Prevention includes enforcing least privilege, regular patching, monitoring for anomalies, using tools like sudo, and implementing multi-factor authentication.
+
+26. What are some tools to monitor system logs and detect anomalies?
+
+	Tools include Splunk, ELK Stack (Elasticsearch, Logstash, Kibana), Syslog-ng, OSSEC, and Snort. They aggregate logs, detect patterns, and alert on suspicious activity like failed logins or unusual traffic.
+
+27. What is the Windows Security Event Log and what are key events to monitor?
+
+	The Windows Security Event Log records security-related events. Key events include logon/logoff (Event ID 4624/4634), account changes (4720), privilege use (4672), and failed access attempts (4625) to detect breaches or misuse.
+
+28. What are secure coding practices to prevent vulnerabilities?
+
+Input validation and sanitization to prevent injection attacks.
+Use parameterized queries for SQL.
+Implement proper error handling without exposing sensitive info.
+Follow OWASP guidelines, like using HTTPS and avoiding hardcoded secrets.
+Regular code reviews and static/dynamic analysis.
+
+29. What is sandboxing in cybersecurity?
+
+	Sandboxing isolates potentially malicious code in a controlled environment (e.g., virtual machines) to test behavior without affecting the host system. It's used for malware analysis, safe browsing, and preventing zero-day exploits.
+
+30. How would you protect an application from SQL Injection?
+
+Use parameterized queries or prepared statements.
+Input validation and sanitization.
+Least privilege for database accounts.
+Web application firewalls (WAF) like ModSecurity.
+Regular security audits and updates.
+31. What is a zero-day vulnerability?
+A zero-day is an unknown software flaw exploited before a patch is available. Attackers use it for stealthy attacks, emphasizing the need for proactive defenses like behavior monitoring.
+
+32. What is ransomware? How do you prevent it?
+
+	Ransomware encrypts files and demands payment. Prevention includes regular backups (offline), endpoint protection (e.g., antivirus), user training, patching, and network segmentation to isolate infections.
+
+33. What is a man-in-the-middle (MITM) attack?
+
+	A MITM attack intercepts communication between two parties, eavesdropping or altering data. It occurs on insecure networks; prevention uses encryption (HTTPS), VPNs, and certificate pinning.
+
+34. What is Cross-Site Scripting (XSS)?
+
+	XSS injects malicious scripts into web pages viewed by others. It exploits poor input validation; prevention includes output encoding, Content Security Policy (CSP), and input sanitization.
+
+35. What is a buffer overflow attack?
+
+	A buffer overflow writes more data than a buffer can hold, corrupting memory and potentially executing arbitrary code. Prevention involves bounds checking, safe functions (e.g., strcpys), and address space layout randomization (ASLR).
+
+36. What are DDoS attacks and how can they be mitigated?
+
+	DDoS floods a target with traffic to overwhelm it. Mitigation uses rate limiting, firewalls, CDNs (e.g., Cloudflare), scrubbing services, and traffic analysis to filter malicious packets.
+
+37. What is phishing and how do you defend against it?
+
+	Phishing tricks users into revealing sensitive info via fake emails/links. Defense includes user training, email filters, multi-factor authentication, and verifying URLs.
+
+38. What is session hijacking?
+
+	Session hijacking steals a user's session ID to impersonate them. It occurs via MITM or XSS; prevention uses secure cookies (HttpOnly, Secure), session timeouts, and HTTPS.
+
+39. What is a botnet?
+
+	A botnet is a network of compromised devices (bots) controlled by attackers for DDoS, spam, or mining. Prevention involves securing IoT devices, patching, and monitoring for command-and-control traffic.
+
+40. What are common indicators of compromise (IoCs)?
+
+	IoCs include unusual network traffic, unauthorized logins, file changes, malware signatures, and anomalous system behavior. Tools like SIEM systems detect them for incident response.
+
+41. What are the top OWASP vulnerabilities?
+
+	Top OWASP Top 10 include injection, broken authentication, sensitive data exposure, XML external entities (XXE), broken access control, security misconfigurations, XSS, insecure deserialization, vulnerable components, and insufficient logging/monitoring.
+
+42. What is penetration testing? How is it different from vulnerability scanning?
+
+	Penetration testing simulates attacks to exploit vulnerabilities and assess defenses. It's more comprehensive than vulnerability scanning, which only identifies weaknesses without exploitation.
+
+43. What tools do you use for penetration testing?
+
+	Common tools: Nmap (scanning), Metasploit (exploitation), Burp Suite (web apps), Wireshark (traffic analysis), John the Ripper (password cracking), and Nessus (scanning).
+
+44. What is Wireshark and how is it used in cybersecurity?
+
+	Wireshark is a packet analyzer that captures and inspects network traffic. It's used for troubleshooting, detecting anomalies, analyzing attacks, and forensic investigations.
+
+45. What is Metasploit and how does it work?
+
+	Metasploit is a penetration testing framework with exploit modules, payloads, and encoders. It works by selecting exploits, configuring payloads, and launching attacks on targets for testing vulnerabilities.
+
+46. What is Nmap and what are its common use cases?
+
+	Nmap is a network scanning tool that discovers hosts, services, and vulnerabilities. Use cases include port scanning, OS detection, service enumeration, and security audits.
+
+47. What is the difference between static and dynamic code analysis?
+
+Static analysis: Examines code without execution, detecting issues like vulnerabilities or code smells via tools like SonarQube.
+Dynamic analysis: Tests running code for runtime issues, such as memory leaks or security flaws, using tools like fuzzers.
+
+48. What is a security information and event management (SIEM) system?
+
+	A SIEM aggregates, analyzes, and correlates logs from multiple sources to detect threats in real-time. It provides alerts, dashboards, and compliance reporting, enabling proactive security.
+
+49. What is threat hunting?
+
+	Threat hunting proactively searches for hidden threats using data analysis, unlike reactive monitoring. It involves hypothesis-driven investigations to uncover advanced persistent threats (APTs).
+
+50. What’s the purpose of an incident response plan?
+
+	An incident response plan outlines steps to detect, contain, eradicate, and recover from security incidents. It minimizes damage, ensures quick recovery, and includes roles, communication, and lessons learned for compliance and resilience.
